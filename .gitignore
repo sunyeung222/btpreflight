@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+snap-*.json
+SUBMISSION.md
+PITCH.md
+*.mp4
